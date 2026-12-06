@@ -1,0 +1,254 @@
+Order_ID,Order_Date,Customer_ID,Product_ID,Product_Name,Category,Quantity,Unit_Price,Sales,Payment_Method,City
+ORD0001,21-05-2025,C1015,P002,USB Keyboard,Accessories,1,22.5,22.5,UPI,Delhi
+ORD0002,30-10-2025,C1003,P002,USB Keyboard,Accessories,2,22.5,45,Card,Hyderabad
+ORD0003,16-09-2025,C1002,P004,Notebook,Stationery,4,3.58,14.32,UPI,Delhi
+ORD0004,23-04-2025,C1038,P009,USB Cable,Electronics,7,7.5,52.5,Cash,Hyderabad
+ORD0005,24-06-2025,C1010,P003,Laptop Stand,Accessories,7,29.99,209.93,UPI,Chennai
+ORD0006,14-07-2025,C1023,P002,USB Keyboard,Accessories,2,20.25,40.5,Cash,Pune
+ORD0007,24-08-2025,C1008,P005,Pen Set,Stationery,1,6.33,6.33,Net Banking,Hyderabad
+ORD0008,18-11-2025,C1057,P009,USB Cable,Electronics,5,8.25,41.25,Cash,Pune
+ORD0009,24-01-2025,,P004,Notebook,Stationery,2,3.25,6.5,Cash,Hyderabad
+ORD0010,14-07-2025,C1030,P004,Notebook,Stationery,2,3.25,6.5,Cash,Bengaluru
+ORD0011,18-04-2025,C1045,P006,Water Bottle,Home,6,12,72,Card,Pune
+ORD0012,25-03-2025,C1025,P003,Laptop Stand,Accessories,4,29.99,119.96,Cash,Delhi
+ORD0013,17-12-2025,C1054,P009,USB Cable,Electronics,4,7.5,30,Card,Bengaluru
+ORD0014,25-07-2025,C1005,P001,Wireless Mouse,Accessories,6,15.99,95.94,UPI,Pune
+ORD0015,02-12-2025,C1026,P006,Water Bottle,Home,4,12,48,Net Banking,Bengaluru
+ORD0016,07-05-2025,C1035,P005,Pen Set,Stationery,3,6.33,18.99,Cash,Delhi
+ORD0017,26-10-2025,C1024,P010,Backpack,Bags,7,39.95,279.65,UPI,Bengaluru
+ORD0018,16-02-2025,C1056,P009,USB Cable,,8,6.75,54,Card,Bengaluru
+ORD0019,02-11-2025,C1025,P003,Laptop Stand,Accessories,7,26.99,188.93,Net Banking,Pune
+ORD0020,11-10-2025,C1044,P008,Headphones,Electronics,5,44.99,224.95,Card,Delhi
+ORD0021,25-11-2025,C1008,P009,USB Cable,Electronics,5,7.5,37.5,Cash,Mumbai
+ORD0022,02-01-2025,C1033,P003,Laptop Stand,Accessories,8,29.99,239.92,UPI,Pune
+ORD0023,24-11-2025,C1039,P002,USB Keyboard,Accessories,5,24.75,123.75,UPI,Bengaluru
+ORD0024,04-10-2025,C1059,P006,Water Bottle,Home,3,13.2,39.6,Card,Pune
+ORD0025,10-01-2025,C1060,P006,Water Bottle,Home,8,10.8,86.4,Cash,Chennai
+ORD0026,04-05-2025,C1006,P004,Notebook,Stationery,1,3.58,3.58,Card,Delhi
+ORD0027,30-09-2025,C1009,P008,Headphones,Electronics,,49.99,99.98,Net Banking,Pune
+ORD0028,28-09-2025,C1028,P003,Laptop Stand,Accessories,5,32.99,164.95,UPI,Pune
+ORD0029,24-07-2025,C1029,P004,Notebook,Stationery,5,3.25,16.25,Net Banking,Hyderabad
+ORD0030,02-02-2025,C1002,P004,Notebook,Stationery,4,3.25,13,UPI,Pune
+ORD0031,06-02-2025,C1015,P004,Notebook,Stationery,1,2.93,2.93,Card,Hyderabad
+ORD0032,21-09-2025,,P006,Water Bottle,Home,2,12,24,Net Banking,Bengaluru
+ORD0033,20-10-2025,C1031,P009,USB Cable,Electronics,3,8.25,24.75,UPI,Mumbai
+ORD0034,18-02-2025,C1043,P007,Desk Lamp,Home,4,31.41,125.64,Net Banking,Chennai
+ORD0035,28-08-2025,C1044,P007,Desk Lamp,Home,7,31.41,219.87,Card,Hyderabad
+ORD0036,25-02-2025,C1013,P007,Desk Lamp,Home,6,34.9,209.4,UPI,Pune
+ORD0037,05-08-2025,C1018,P008,Headphones,Electronics,3,49.99,149.97,Net Banking,Bengaluru
+ORD0038,09-10-2025,C1004,P002,USB Keyboard,Accessories,8,20.25,162,Card,Hyderabad
+ORD0039,28-07-2025,C1031,P004,Notebook,Stationery,3,3.25,9.75,UPI,Mumbai
+ORD0040,14-07-2025,C1025,P001,Wireless Mouse,Accessories,3,14.39,43.17,Cash,Mumbai
+ORD0041,23-12-2025,C1043,P005,Pen Set,Stationery,7,6.33,44.31,Net Banking,Bengaluru
+ORD0042,22-04-2025,C1038,P004,Notebook,Stationery,5,2.93,14.65,Card,Delhi
+ORD0043,not-a-date,C1031,P006,Water Bottle,Home,1,13.2,13.2,UPI,Hyderabad
+ORD0044,06-04-2025,C1039,P009,USB Cable,Electronics,2,6.75,13.5,Card,Delhi
+ORD0045,03-03-2025,C1016,P004,Notebook,Stationery,7,3.58,25.06,Card,Pune
+ORD0046,03-12-2025,C1037,P002,USB Keyboard,Accessories,7,24.75,173.25,Cash,Chennai
+ORD0047,03-05-2025,C1026,P004,Notebook,Stationery,6,3.25,19.5,UPI,Delhi
+ORD0048,11-06-2025,C1001,P005,Pen Set,Stationery,8,5.17,41.36,Net Banking,Pune
+ORD0049,07-02-2025,C1014,P010,Backpack,Bags,2,43.95,87.9,Cash,Bengaluru
+ORD0050,06-05-2025,C1019,P006,Water Bottle,Home,2,12,24,UPI,Mumbai
+ORD0051,10-11-2025,C1001,P009,USB Cable,Electronics,5,8.25,41.25,Cash,Delhi
+ORD0052,16-05-2025,C1057,P002,USB Keyboard,Accessories,3,20.25,60.75,Card,Delhi
+ORD0053,20-05-2025,C1039,P009,USB Cable,Electronics,3,7.5,22.5,UPI,Delhi
+ORD0054,18-12-2025,C1033,P006,Water Bottle,,4,12,48,Net Banking,Chennai
+ORD0055,21-11-2025,C1054,P001,Wireless Mouse,Accessories,2,15.99,31.98,Cash,Hyderabad
+ORD0056,08-03-2025,C1011,P001,Wireless Mouse,Accessories,6,15.99,95.94,Net Banking,Pune
+ORD0057,27-02-2025,C1057,P007,Desk Lamp,Home,1,31.41,31.41,UPI,Pune
+ORD0058,26-10-2025,C1010,P001,Wireless Mouse,Accessories,6,17.59,105.54,Net Banking,Bengaluru
+ORD0059,06-07-2025,C1058,P001,Wireless Mouse,Accessories,5,14.39,71.95,Cash,Bengaluru
+ORD0060,01-07-2025,C1057,P004,Notebook,Stationery,2,3.58,7.16,Net Banking,Pune
+ORD0061,25-03-2025,C1057,P003,Laptop Stand,Accessories,4,29.99,119.96,Net Banking,Hyderabad
+ORD0062,30-07-2025,C1018,P003,Laptop Stand,Accessories,6,29.99,179.94,UPI,Delhi
+ORD0063,20-01-2025,C1015,P002,USB Keyboard,Accessories,7,22.5,157.5,UPI,Mumbai
+ORD0064,27-04-2025,C1002,P006,Water Bottle,Home,5,12,60,UPI,Mumbai
+ORD0065,05-02-2025,,P006,Water Bottle,Home,5,12,60,Net Banking,Delhi
+ORD0066,15-01-2025,C1057,P009,USB Cable,Electronics,6,6.75,40.5,Cash,Bengaluru
+ORD0067,20-01-2025,C1039,P010,Backpack,Bags,5,35.96,179.8,Net Banking,Chennai
+ORD0068,07-11-2025,C1008,P006,Water Bottle,Home,7,13.2,92.4,Net Banking,Pune
+ORD0069,23-01-2025,C1001,P004,Notebook,Stationery,5,3.25,16.25,UPI,Chennai
+ORD0070,07-12-2025,C1040,P007,Desk Lamp,Home,2,34.9,69.8,Cash,Delhi
+ORD0071,17-09-2025,C1043,P002,USB Keyboard,Accessories,5,22.5,112.5,upi,Chennai
+ORD0072,11-10-2025,C1013,P007,Desk Lamp,Home,5,34.9,174.5,Net Banking,Delhi
+ORD0073,12-11-2025,C1020,P007,Desk Lamp,Home,3,38.39,115.17,Net Banking,Pune
+ORD0074,27-05-2025,C1028,P001,Wireless Mouse,Accessories,5,15.99,79.95,Cash,Mumbai
+ORD0075,12-12-2025,C1033,P008,Headphones,Electronics,8,49.99,399.92,Net Banking,Delhi
+ORD0076,26-05-2025,C1043,P003,Laptop Stand,Accessories,2,32.99,65.98,Cash,Hyderabad
+ORD0077,26-04-2025,C1010,P004,Notebook,Stationery,5,3.25,16.25,Card,Hyderabad
+ORD0078,09-11-2025,C1030,P004,Notebook,Stationery,8,2.93,23.44,Net Banking,Delhi
+ORD0079,23-12-2025,C1032,P010,Backpack,Bags,4,39.95,159.8,Net Banking,Bengaluru
+ORD0080,24-02-2025,C1015,P003,Laptop Stand,Accessories,1,29.99,29.99,UPI,Delhi
+ORD0081,26-01-2025,C1016,P009,USB Cable,Electronics,8,8.25,66,Card,Mumbai
+ORD0082,08-12-2025,C1036,P003,Laptop Stand,Accessories,8,32.99,263.92,Cash,Mumbai
+ORD0083,08-10-2025,C1058,P010,Backpack,Bags,7,39.95,279.65,UPI,Delhi
+ORD0084,13-05-2025,C1054,P008,Headphones,Electronics,8,49.99,399.92,Cash,Pune
+ORD0085,21-05-2025,C1005,P008,Headphones,Electronics,4,49.99,199.96,Cash,Bengaluru
+ORD0086,13-06-2025,C1006,P005,Pen Set,Stationery,6,6.33,37.98,UPI,Bengaluru
+ORD0087,22-12-2025,C1046,P004,Notebook,Stationery,7,3.25,22.75,UPI,Hyderabad
+ORD0088,19-06-2025,C1030,P007,Desk Lamp,Home,7,38.39,268.73,Net Banking,Hyderabad
+ORD0089,19-07-2025,C1045,P004,Notebook,Stationery,,3.58,25.06,Card,Pune
+ORD0090,04-01-2025,C1020,P007,Desk Lamp,Home,8,34.9,279.2,Net Banking,Mumbai
+ORD0091,07-09-2025,C1018,P009,USB Cable,Electronics,4,7.5,30,Net Banking,Mumbai
+ORD0092,22-06-2025,C1047,P001,Wireless Mouse,Accessories,7,15.99,111.93,UPI,Mumbai
+ORD0093,21-07-2025,C1037,P003,Laptop Stand,Accessories,1,32.99,32.99,Card,Hyderabad
+ORD0094,25-08-2025,C1004,P007,Desk Lamp,Home,3,34.9,104.7,Cash,Mumbai
+ORD0095,21-08-2025,C1022,P006,Water Bottle,Home,4,12,48,Net Banking,Chennai
+ORD0096,11-02-2025,C1002,P007,Desk Lamp,Home,5,34.9,174.5,Card,Chennai
+ORD0097,30-11-2025,C1049,P004,Notebook,Stationery,2,2.93,5.86,Card,Bengaluru
+ORD0098,15-11-2025,C1016,P004,Notebook,,1,3.25,3.25,UPI,Mumbai
+ORD0099,27-08-2025,C1050,P002,USB Keyboard,Accessories,4,22.5,90,Cash,Bengaluru
+ORD0100,25-03-2025,C1007,P010,Backpack,Bags,2,39.95,79.9,Card,Chennai
+ORD0101,23-07-2025,C1005,P010,Backpack,Bags,7,39.95,279.65,UPI,Hyderabad
+ORD0102,17-10-2025,C1023,P005,Pen Set,Stationery,2,5.17,10.34,Net Banking,Delhi
+ORD0103,17-09-2025,C1001,P006,Water Bottle,Home,2,12,24,Net Banking,Mumbai
+ORD0104,05-07-2025,C1046,P002,USB Keyboard,Accessories,7,22.5,157.5,UPI,Mumbai
+ORD0105,12-11-2025,C1050,P003,Laptop Stand,Accessories,5,32.99,164.95,Net Banking,Mumbai
+ORD0106,15-06-2025,C1054,P007,Desk Lamp,Home,5,34.9,174.5,Card,Chennai
+ORD0107,26-08-2025,C1040,P008,Headphones,Electronics,4,54.99,219.96,Net Banking,Chennai
+ORD0108,16-06-2025,C1032,P001,Wireless Mouse,Accessories,8,15.99,127.92,UPI,Chennai
+ORD0109,24-05-2025,C1045,P005,Pen Set,Stationery,6,6.33,37.98,Cash,Pune
+ORD0110,13-02-2025,,P001,Wireless Mouse,Accessories,4,15.99,63.96,Net Banking,Mumbai
+ORD0111,20-12-2025,C1042,P009,USB Cable,Electronics,4,7.5,30,Net Banking,Mumbai
+ORD0112,31-05-2025,C1026,P001,Wireless Mouse,Accessories,2,15.99,31.98,UPI,Chennai
+ORD0113,31-08-2025,C1034,P010,Backpack,Bags,6,43.95,263.7,Cash,Mumbai
+ORD0114,30-06-2025,C1018,P009,USB Cable,Electronics,6,7.5,45,Cash,Chennai
+ORD0115,09-04-2025,C1008,P004,Notebook,Stationery,2,3.25,6.5,UPI,Bengaluru
+ORD0116,22-05-2025,C1049,P004,Notebook,Stationery,8,3.58,28.64,Cash,Hyderabad
+ORD0117,27-04-2025,C1012,P004,Notebook,Stationery,5,3.25,16.25,Cash,Hyderabad
+ORD0118,21-05-2025,C1004,P009,USB Cable,Electronics,3,6.75,20.25,Cash,Delhi
+ORD0119,22-02-2025,C1037,P003,Laptop Stand,Accessories,8,26.99,215.92,Cash,Mumbai
+ORD0120,24-06-2025,C1004,P008,Headphones,Electronics,8,49.99,399.92,Cash,Mumbai
+ORD0121,25-07-2025,C1005,P002,USB Keyboard,Accessories,2,22.5,45,Card,Bengaluru
+ORD0122,13-02-2025,C1008,P003,Laptop Stand,Accessories,5,29.99,149.95,Net Banking,Pune
+ORD0123,25-09-2025,C1029,P010,Backpack,Bags,4,39.95,159.8,Net Banking,Chennai
+ORD0124,06-06-2025,C1040,P010,Backpack,Bags,7,43.95,307.65,Card,Pune
+ORD0125,17-11-2025,C1017,P002,USB Keyboard,Accessories,4,22.5,90,Card,Bengaluru
+ORD0126,10-10-2025,C1011,P004,Notebook,Stationery,3,2.93,8.79,Card,Mumbai
+ORD0127,30-05-2025,C1015,P008,Headphones,Electronics,8,44.99,359.92,Cash,Delhi
+ORD0128,06-02-2025,C1060,P005,Pen Set,Stationery,8,5.75,46,Cash,Delhi
+ORD0129,06-08-2025,C1035,P010,Backpack,Bags,4,35.96,143.84,UPI,Delhi
+ORD0130,14-03-2025,C1004,P003,Laptop Stand,Accessories,5,26.99,134.95,UPI,Chennai
+ORD0131,13-08-2025,C1030,P010,Backpack,Bags,5,35.96,179.8,Cash,Delhi
+ORD0132,14-09-2025,C1032,P007,Desk Lamp,Home,5,38.39,191.95,Net Banking,Hyderabad
+ORD0133,not-a-date,C1039,P010,Backpack,Bags,1,39.95,39.95,Cash,Hyderabad
+ORD0134,12-12-2025,C1038,P002,USB Keyboard,Accessories,4,24.75,99,Card,Delhi
+ORD0135,31-03-2025,C1034,P005,Pen Set,Stationery,1,5.75,5.75,Net Banking,Chennai
+ORD0136,22-11-2025,C1006,P003,Laptop Stand,Accessories,7,29.99,209.93,Net Banking,Chennai
+ORD0137,14-06-2025,C1055,P007,Desk Lamp,Home,6,31.41,188.46,UPI,Chennai
+ORD0138,28-05-2025,C1053,P007,Desk Lamp,Home,8,34.9,279.2,Card,Mumbai
+ORD0139,10-05-2025,C1008,P002,USB Keyboard,Accessories,6,22.5,135,Net Banking,Pune
+ORD0140,31-07-2025,C1013,P001,Wireless Mouse,Accessories,8,14.39,115.12,Cash,Pune
+ORD0141,27-01-2025,C1018,P008,Headphones,Electronics,8,49.99,399.92,UPI,Chennai
+ORD0142,04-03-2025,C1041,P008,Headphones,Electronics,8,44.99,359.92,UPI,Delhi
+ORD0143,10-10-2025,C1036,P003,Laptop Stand,Accessories,5,26.99,134.95,Net Banking,Hyderabad
+ORD0144,25-08-2025,C1042,P004,Notebook,Stationery,2,2.93,5.86,UPI,Mumbai
+ORD0145,01-08-2025,C1031,P005,Pen Set,,5,5.75,28.75,UPI,Mumbai
+ORD0146,16-07-2025,C1059,P009,USB Cable,Electronics,3,7.5,22.5,UPI,Hyderabad
+ORD0147,24-06-2025,C1018,P005,Pen Set,Stationery,7,6.33,44.31,Card,Chennai
+ORD0148,18-03-2025,C1035,P005,Pen Set,Stationery,8,5.75,46,Net Banking,Chennai
+ORD0149,22-08-2025,C1056,P006,Water Bottle,Home,7,12,84,UPI,Delhi
+ORD0150,30-04-2025,C1003,P004,Notebook,Stationery,7,3.25,22.75,Cash,Delhi
+ORD0151,17-07-2025,C1032,P008,Headphones,Electronics,7,49.99,349.93,Card,Bengaluru
+ORD0152,21-02-2025,C1007,P009,USB Cable,Electronics,6,7.5,45,Net Banking, hyderabad 
+ORD0153,02-12-2025,C1005,P003,Laptop Stand,Accessories,7,29.99,209.93,Net Banking,Chennai
+ORD0154,29-11-2025,C1055,P006,Water Bottle,Home,7,10.8,75.6,Cash,Delhi
+ORD0155,12-06-2025,C1056,P009,USB Cable,Electronics,7,7.5,52.5,Card,Pune
+ORD0156,20-11-2025,C1015,P002,USB Keyboard,Accessories,4,22.5,90,Card,Mumbai
+ORD0157,16-08-2025,C1045,P002,USB Keyboard,Accessories,2,22.5,45,Cash,Hyderabad
+ORD0158,29-01-2025,C1023,P001,Wireless Mouse,Accessories,6,15.99,95.94,Cash,Mumbai
+ORD0159,29-09-2025,C1037,P003,Laptop Stand,Accessories,4,29.99,119.96,UPI,Bengaluru
+ORD0160,09-11-2025,C1040,P003,Laptop Stand,Accessories,2,29.99,59.98,UPI,Mumbai
+ORD0161,29-04-2025,C1041,P010,Backpack,Bags,3,39.95,119.85,Cash,Mumbai
+ORD0162,27-08-2025,C1044,P005,Pen Set,Stationery,1,5.75,5.75,UPI,Hyderabad
+ORD0163,28-10-2025,C1041,P008,Headphones,Electronics,6,49.99,299.94,Net Banking,Delhi
+ORD0164,04-06-2025,C1025,P005,Pen Set,Stationery,8,5.75,46,Net Banking,Hyderabad
+ORD0165,20-10-2025,C1037,P004,Notebook,Stationery,7,3.25,22.75,Cash,Delhi
+ORD0166,04-12-2025,C1018,P005,Pen Set,Stationery,1,5.75,5.75,Card,Pune
+ORD0167,27-05-2025,C1039,P001,Wireless Mouse,Accessories,8,15.99,127.92,Cash,Bengaluru
+ORD0168,14-12-2025,C1041,P004,Notebook,Stationery,5,3.25,16.25,Card,Delhi
+ORD0169,14-08-2025,C1038,P001,Wireless Mouse,Accessories,5,14.39,71.95,Cash,Delhi
+ORD0170,01-06-2025,C1048,P003,Laptop Stand,Accessories,2,29.99,59.98,Net Banking,Bengaluru
+ORD0171,04-10-2025,C1034,P004,Notebook,Stationery,3,3.25,9.75,Cash,Bengaluru
+ORD0172,01-06-2025,C1052,P005,Pen Set,Stationery,8,5.75,46,Card,Mumbai
+ORD0173,26-04-2025,C1055,P002,USB Keyboard,Accessories,3,22.5,67.5,Cash,Hyderabad
+ORD0174,16-05-2025,C1008,P007,Desk Lamp,Home,1,38.39,38.39,Net Banking,Chennai
+ORD0175,23-11-2025,C1007,P005,Pen Set,Stationery,7,5.75,40.25,UPI,Mumbai
+ORD0176,09-11-2025,C1042,P001,Wireless Mouse,Accessories,6,15.99,95.94,Card,Delhi
+ORD0177,29-11-2025,C1008,P008,Headphones,Electronics,5,49.99,249.95,UPI,Hyderabad
+ORD0178,10-09-2025,C1007,P001,Wireless Mouse,Accessories,5,14.39,71.95,UPI,Pune
+ORD0179,21-08-2025,,P003,Laptop Stand,Accessories,7,29.99,209.93,Net Banking,Pune
+ORD0180,02-12-2025,C1054,P003,Laptop Stand,Accessories,7,26.99,188.93,Net Banking,Pune
+ORD0181,17-01-2025,C1014,P007,Desk Lamp,Home,5,34.9,174.5,Net Banking,Mumbai
+ORD0182,20-02-2025,C1035,P004,Notebook,Stationery,6,3.25,19.5,Cash,Hyderabad
+ORD0183,08-04-2025,C1055,P007,Desk Lamp,Home,5,31.41,157.05,Net Banking,Hyderabad
+ORD0184,26-01-2025,C1016,P004,Notebook,Stationery,1,3.25,3.25,UPI,Pune
+ORD0185,11-10-2025,C1038,P004,Notebook,Stationery,2,3.25,6.5,UPI,Bengaluru
+ORD0186,02-11-2025,C1018,P006,Water Bottle,Home,3,10.8,32.4,UPI,Bengaluru
+ORD0187,31-03-2025,C1043,P009,USB Cable,Electronics,5,6.75,33.75,Card,Bengaluru
+ORD0188,02-05-2025,C1021,P001,Wireless Mouse,Accessories,6,17.59,105.54,Card,Bengaluru
+ORD0189,06-03-2025,C1034,P005,Pen Set,Stationery,1,5.75,5.75,Card,Delhi
+ORD0190,18-08-2025,C1033,P002,USB Keyboard,Accessories,8,22.5,180,Card,Mumbai
+ORD0191,11-11-2025,C1047,P009,USB Cable,Electronics,4,6.75,27,Cash,Mumbai
+ORD0192,03-09-2025,C1028,P001,Wireless Mouse,Accessories,1,15.99,15.99,Card,Mumbai
+ORD0193,11-02-2025,C1039,P008,Headphones,Electronics,2,49.99,99.98,UPI,Hyderabad
+ORD0194,16-11-2025,C1036,P003,Laptop Stand,Accessories,5,32.99,164.95,Cash,Mumbai
+ORD0195,21-08-2025,C1039,P010,Backpack,Bags,5,43.95,219.75,Net Banking,Hyderabad
+ORD0196,09-08-2025,C1057,P002,USB Keyboard,Accessories,4,22.5,90,UPI,Mumbai
+ORD0197,24-07-2025,C1047,P006,Water Bottle,Home,8,12,96,Card,Chennai
+ORD0198,07-12-2025,C1024,P007,Desk Lamp,Home,6,34.9,209.4,UPI,Delhi
+ORD0199,16-02-2025,C1006,P008,Headphones,Electronics,2,44.99,89.98,Net Banking,Hyderabad
+ORD0200,12-10-2025,C1038,P006,Water Bottle,Home,999,10.8,32.4,Cash,Delhi
+ORD0201,01-07-2025,C1056,P002,USB Keyboard,Accessories,7,22.5,157.5,Card,Chennai
+ORD0202,30-06-2025,C1037,P010,Backpack,Bags,5,35.96,179.8,UPI,Bengaluru
+ORD0203,25-02-2025,C1055,P008,Headphones,Electronics,4,49.99,199.96,Cash,Hyderabad
+ORD0204,08-08-2025,C1050,P005,Pen Set,Stationery,4,6.33,25.32,Card,Pune
+ORD0205,03-04-2025,C1045,P005,Pen Set,Stationery,1,5.75,5.75,Cash,Chennai
+ORD0206,03-04-2025,C1037,P006,Water Bottle,Home,1,12,12,Net Banking,Hyderabad
+ORD0207,16-02-2025,C1014,P003,Laptop Stand,Accessories,1,32.99,32.99,Net Banking,Mumbai
+ORD0208,22-03-2025,C1020,P008,Headphones,Electronics,6,49.99,299.94,Cash,Pune
+ORD0209,27-01-2025,C1011,P010,Backpack,Bags,2,39.95,79.9,Card,Delhi
+ORD0210,15-08-2025,C1032,P002,USB Keyboard,Accessories,5,22.5,112.5,Net Banking,Mumbai
+ORD0211,20-09-2025,C1023,P005,Pen Set,Stationery,4,5.17,20.68,Net Banking,Hyderabad
+ORD0212,27-09-2025,C1003,P005,Pen Set,Stationery,8,5.75,46,UPI,Mumbai
+ORD0213,04-01-2025,C1020,P010,Backpack,Bags,1,39.95,39.95,UPI,Bengaluru
+ORD0214,17-06-2025,C1001,P005,Pen Set,Stationery,5,5.17,25.85,Net Banking,Delhi
+ORD0215,08-03-2025,C1035,P007,Desk Lamp,Home,3,34.9,104.7,UPI,Pune
+ORD0216,06-02-2025,C1056,P009,USB Cable,Electronics,6,7.5,45,Card,Mumbai
+ORD0217,09-02-2025,C1037,P001,Wireless Mouse,Accessories,8,15.99,127.92,Net Banking,Pune
+ORD0218,29-05-2025,C1026,P007,Desk Lamp,Home,7,31.41,219.87,Card,Chennai
+ORD0219,20-12-2025,C1006,P003,Laptop Stand,Accessories,8,29.99,239.92,Net Banking,Hyderabad
+ORD0220,29-10-2025,C1034,P004,Notebook,Stationery,7,3.25,22.75,Card,Mumbai
+ORD0221,24-04-2025,C1050,P005,Pen Set,Stationery,6,5.75,34.5,UPI,Hyderabad
+ORD0222,29-09-2025,C1013,P009,USB Cable,Electronics,2,8.25,16.5,Cash,Chennai
+ORD0223,22-02-2025,C1017,P003,Laptop Stand,Accessories,4,-15,-15,UPI,Bengaluru
+ORD0224,02-12-2025,C1012,P010,Backpack,Bags,3,35.96,107.88,Net Banking,Mumbai
+ORD0225,15-12-2025,C1042,P010,Backpack,Bags,8,43.95,351.6,Cash,Delhi
+ORD0226,14-08-2025,C1031,P006,Water Bottle,Home,3,10.8,32.4,Net Banking,Delhi
+ORD0227,30-10-2025,C1023,P005,Pen Set,Stationery,5,5.17,25.85,Card,Chennai
+ORD0228,20-01-2025,C1024,P008,Headphones,Electronics,8,44.99,359.92,Cash,Hyderabad
+ORD0229,25-08-2025,C1036,P002,USB Keyboard,Accessories,7,24.75,173.25,Card,Mumbai
+ORD0230,14-06-2025,C1031,P010,Backpack,Bags,4,43.95,175.8,UPI,Hyderabad
+ORD0231,25-06-2025,C1033,P008,Headphones,Electronics,2,44.99,89.98,UPI,Hyderabad
+ORD0232,13-08-2025,C1034,P004,Notebook,Stationery,8,3.58,28.64,UPI,Chennai
+ORD0233,18-07-2025,C1050,P006,Water Bottle,Home,5,12,60,Cash,Delhi
+ORD0234,20-11-2025,C1005,P010,Backpack,Bags,1,39.95,39.95,Cash,Hyderabad
+ORD0235,26-05-2025,C1047,P009,USB Cable,Electronics,7,7.5,52.5,UPI,Chennai
+ORD0236,29-06-2025,C1042,P002,USB Keyboard,Accessories,3,22.5,67.5,Net Banking,Bengaluru
+ORD0237,08-06-2025,C1025,P010,Backpack,Bags,2,43.95,87.9,Cash,Bengaluru
+ORD0238,27-11-2025,C1033,P009,USB Cable,Electronics,2,7.5,15,Cash,Hyderabad
+ORD0239,03-04-2025,C1022,P006,Water Bottle,Home,5,12,60,Net Banking,Bengaluru
+ORD0240,21-03-2025,C1019,P004,Notebook,Stationery,3,2.93,8.79,Card,Pune
+ORD0241,05-12-2025,C1057,P009,USB Cable,Electronics,1,7.5,7.5,UPI,Pune
+ORD0242,25-03-2025,C1054,P007,Desk Lamp,Home,3,34.9,104.7,UPI,Delhi
+ORD0243,30-07-2025,C1044,P008,Headphones,Electronics,1,49.99,49.99,UPI,Mumbai
+ORD0244,18-08-2025,C1035,P010,Backpack,Bags,5,39.95,199.75,UPI,Chennai
+ORD0245,08-07-2025,C1029,P008,Headphones,Electronics,4,54.99,219.96,Net Banking,Chennai
+ORD0246,24-03-2025,C1052,P007,Desk Lamp,Home,7,34.9,244.3,UPI,Chennai
+ORD0247,10-07-2025,C1060,P001,Wireless Mouse,Accessories,8,17.59,140.72,Card,Delhi
+ORD0248,26-05-2025,C1049,P009,USB Cable,Electronics,2,6.75,13.5,UPI,Chennai
+ORD0249,12-08-2025,C1059,P008,Headphones,Electronics,3,44.99,134.97,UPI,Mumbai
+ORD0250,01-08-2025,C1026,P006,Water Bottle,Home,1,10.8,10.8,Cash,Bengaluru
+ORD0013,17-12-2025,C1054,P009,USB Cable,Electronics,4,7.5,30,Card,Bengaluru
+ORD0046,03-12-2025,C1037,P002,USB Keyboard,Accessories,7,24.75,173.25,Cash,Chennai
+ORD0121,25-07-2025,C1005,P002,USB Keyboard,Accessories,2,22.5,45,Card,Bengaluru
